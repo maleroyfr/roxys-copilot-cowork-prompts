@@ -24,7 +24,6 @@ L’objectif n’est pas de “demander un résumé” à Copilot, mais de lui c
 | `prompts/07-deplacer-fichier-onedrive.md` | Déplacer un fichier ou dossier dans OneDrive |
 | `prompts/08-inventaire-sessions-cowork.md` | Inventorier les sessions Copilot Cowork |
 | `prompts/09-prompt-generique-roxys.md` | Modèle générique réutilisable |
-| `examples/message-teams.md` | Message court à partager dans Teams |
 
 ## Principes d’utilisation
 
